@@ -16,3 +16,7 @@
 
 how do you add images to wiki pages in github” - there’s actually a button to add image url - but where should the image be stored? if i don’t want those images to be stored in the main repo
 
+### Option 2: When you don't want to store the image in the main repository
+
+
+
