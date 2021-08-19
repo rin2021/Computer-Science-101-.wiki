@@ -22,5 +22,5 @@
 ![screengrab 3](https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF)
 1. Discard the issue once you've got the code.
 1. If you want to adjust the image size, apply the following html tag to your image:  
-\<img src="img_girl.jpg" alt="Girl in a jacket" width="800" height="350">
-<img src="https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF" alt="Girl in a jacket" width="800" height="350">
+\<img src="img_girl.jpg" alt="Girl in a jacket" width="600" height="250">
+<img src="https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF" alt="Girl in a jacket" width="600" height="250">
