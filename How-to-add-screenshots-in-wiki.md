@@ -14,16 +14,16 @@
 ![screengrab-2](https://github.com/rin2021/Computer-Science-101-/blob/main/Src/Assets/screengrab%202.GIF)
 
 
-how do you add images to wiki pages in github” - there’s actually a button to add image url - but where should the image be stored? if i don’t want those images to be stored in the main repo
+*how do you add images to wiki pages in github” - there’s actually a button to add image url - but where should the image be stored? if i don’t want those images to be stored in the main repo*
 
-### Option 2: When you don't want to store the image in the main repository
+### Option 2: How to add images in GitHub wiki page when you don't want to store the images in the main repository.
 
-You can do this simple trick. 
-1. Go to issue and create new issue.
-1. Drag and drop your image to the text box.
-1. It will convert the image into code.
+**You can do this simple and effective trick.** 
+
+1. Go to any repo and create a new issue.
+1. Drag and drop your image into the text box.
+1. It will convert the image to code.
 1. Copy the code and paste it where you want to insert the image - wiki page in this case.
+1. Discard the issue once you've got the code.
 ![screen grab 1](https://user-images.githubusercontent.com/83396215/129984400-952806b9-775c-4536-a370-420173d2aa98.GIF)
-   
-
-
+ 
