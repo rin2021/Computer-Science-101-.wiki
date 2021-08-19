@@ -25,5 +25,5 @@
 1. It will convert the image to code.
 1. Copy the code and paste it where you want to insert the image - wiki page in this case.
 1. Discard the issue once you've got the code.
-![screen grab 1](https://user-images.githubusercontent.com/83396215/129984400-952806b9-775c-4536-a370-420173d2aa98.GIF)
- 
+![screengrab 2](https://user-images.githubusercontent.com/83396215/129988438-38a9fbf5-8298-4be0-bd12-b1fc907977cc.GIF)
+1. If you want to adjust the image size, apply the following html tag to your image: 
